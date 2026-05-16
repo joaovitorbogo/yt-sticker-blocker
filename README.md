@@ -1,34 +1,34 @@
 # YouTube Sticker Blocker
 
-Uma extensão para navegador que bloqueia stickers e elementos indesejados na interface do YouTube, proporcionando uma experiência de visualização mais limpa.
+A browser extension that blocks stickers and unwanted elements on the YouTube interface, providing a cleaner viewing experience.
 
-## 🚀 Funcionalidades
+## 🚀 Features
 
-- Remove stickers de chat ao vivo.
-- Bloqueia elementos sobrepostos em vídeos.
-- Interface simples e leve.
-- Fácil de ativar/desativar via popup.
+- Removes live chat stickers.
+- Blocks overlay elements on videos.
+- Simple and lightweight interface.
+- Easy to enable/disable via popup.
 
-## 🛠️ Instalação
+## 🛠️ Installation
 
-Como esta extensão ainda não está na Chrome Web Store, você pode instalá-la manualmente:
+As this extension is not yet on the Chrome Web Store, you can install it manually:
 
-1. Faça o download ou clone este repositório:
+1. Download or clone this repository:
    ```bash
    git clone https://github.com/joaovitorbogo/yt-sticker-blocker.git
    ```
-2. Abra o seu navegador (Chrome, Edge, Brave, etc.) e vá para a página de extensões (`chrome://extensions`).
-3. Ative o **"Modo do desenvolvedor"** no canto superior direito.
-4. Clique em **"Carregar sem compactação"**.
-5. Selecione a pasta onde você baixou/clonou este projeto.
+2. Open your browser (Chrome, Edge, Brave, etc.) and go to the extensions page (`chrome://extensions`).
+3. Enable **"Developer mode"** in the top right corner.
+4. Click on **"Load unpacked"**.
+5. Select the folder where you downloaded/cloned this project.
 
-## 📖 Como usar
+## 📖 How to Use
 
-Após a instalação, o ícone da extensão aparecerá na sua barra de ferramentas. Clique nele para abrir o popup e gerenciar as configurações de bloqueio enquanto assiste ao YouTube.
+After installation, the extension icon will appear in your toolbar. Click it to open the popup and manage blocking settings while watching YouTube.
 
-## 📄 Licença
+## 📄 License
 
-Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
 
 ---
-Desenvolvido por [joaovitorbogo](https://github.com/joaovitorbogo)
+Developed by [joaovitorbogo](https://github.com/joaovitorbogo)
